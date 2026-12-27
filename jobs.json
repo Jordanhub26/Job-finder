@@ -1,63 +1,137 @@
 {
- "searched": "2026-12-27T10:15:16+00:00",
+ "searched": "2026-12-27T16:59:04+00:00",
+ "began": "2026-12-22T22:12:39+00:00",
  "days": 14,
  "problems": [
   {
-   "name": "Elevance Health",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Centene",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Humana",
-   "why": "the search ran out of time"
-  },
-  {
    "name": "McKesson",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Cencora",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Cardinal Health",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Labcorp",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Abbott",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Devoted Health",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Zenith American Solutions",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Molina Healthcare",
-   "why": "the search ran out of time"
-  },
-  {
-   "name": "Himalayas",
-   "why": "13 of 13 searches failed (the search ran out of time)"
-  },
-  {
-   "name": "The Cigna Group",
-   "why": "the search ran out of time"
+   "why": "has many jobs, so the next search picks up where this one stopped"
   }
  ],
  "extra": [
   "prior authorization specialist"
  ],
+ "sources": {
+  "Himalayas": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "UnitedHealth Group / Optum": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Molina Healthcare": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "EXL": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "CVS Health / Aetna": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "The Cigna Group": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Elevance Health": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Centene": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Humana": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "McKesson": {
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": "has many jobs, so the next search picks up where this one stopped"
+  },
+  "Cencora": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Cardinal Health": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Labcorp": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Abbott": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Devoted Health": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Zenith American Solutions": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Highmark Health": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Health Care Service Corporation": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  },
+  "Voya Financial": {
+   "ok": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-27T16:59:04+00:00",
+   "why": ""
+  }
+ },
+ "rules": "2c4b8defe6",
+ "skipped": {
+  "ff6b40cd30": "2026-12-27",
+  "6952bf783a": "2026-12-27",
+  "6bbceaaa39": "2026-12-27",
+  "fea3aa2b13": "2026-12-27",
+  "7302011091": "2026-12-27",
+  "42d60960be": "2026-12-27",
+  "5fe10a26ba": "2026-12-27",
+  "5e4379b593": "2026-12-27",
+  "f2c5f6cd97": "2026-12-27",
+  "a50bbfd068": "2026-12-27",
+  "fd2d2e978e": "2026-12-27",
+  "9873d3f25e": "2026-12-27",
+  "8fc8116e0f": "2026-12-27",
+  "12cea05f36": "2026-12-27",
+  "b91e29f2f0": "2026-12-27",
+  "2a39a63e1b": "2026-12-27",
+  "f7df79fff6": "2026-12-27",
+  "71781c0009": "2026-12-27",
+  "6e12658dbf": "2026-12-27",
+  "1b94d79f5d": "2026-12-27",
+  "0ccf88e91d": "2026-12-27",
+  "abd2050bca": "2026-12-27"
+ },
  "jobs": {
   "cvs|claimbenefitspecialist|R1106458": {
    "title": "Claim Benefit Specialist",
@@ -70,6 +144,7 @@
    "fortune": true,
    "req": "R1106458",
    "closes": "2026-12-31",
+   "ad": "5152edac33",
    "pay_low": 17.0,
    "pay_high": 34.15,
    "notes": [
@@ -79,6 +154,13 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|patientsafetydrgclinicalvalidationauditor|JR215767": {
@@ -92,6 +174,7 @@
    "fortune": true,
    "req": "JR215767",
    "closes": "2027-01-21",
+   "ad": "b864430fb8",
    "pay_low": 41.62,
    "pay_high": 62.42,
    "notes": [
@@ -117,6 +200,20 @@
     "TX"
    ],
    "match": false,
+   "needs": [
+    "Ad mentions 10+ years of related experience"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Medical records",
+    "Provider contracts",
+    "Disability claims",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|grievanceappealsanalysti|JR210340": {
@@ -130,6 +227,7 @@
    "fortune": true,
    "req": "JR210340",
    "closes": "2026-12-28",
+   "ad": "ccf45a8782",
    "pay_low": 19.92,
    "pay_high": 24.9,
    "notes": [
@@ -154,6 +252,16 @@
     "VA"
    ],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Medical records",
+    "Disability claims",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|diagnosisrelatedgroupclinicalvalidationauditor|JR215531": {
@@ -167,6 +275,7 @@
    "fortune": true,
    "req": "JR215531",
    "closes": "2027-01-30",
+   "ad": "4d9003ca3a",
    "pay_low": null,
    "pay_high": null,
    "notes": [
@@ -188,6 +297,19 @@
     "TX"
    ],
    "match": false,
+   "needs": [
+    "Ad mentions 8+ years of related experience"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Disability claims",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|claimsrepresentativei|JR212562": {
@@ -201,6 +323,7 @@
    "fortune": true,
    "req": "JR212562",
    "closes": "2027-01-14",
+   "ad": "23ef2de7fb",
    "pay_low": 14.69,
    "pay_high": 22.03,
    "notes": [
@@ -216,6 +339,15 @@
     "VA"
    ],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|clinicalproviderauditori|JR208763": {
@@ -229,6 +361,7 @@
    "fortune": true,
    "req": "JR208763",
    "closes": "2026-12-31",
+   "ad": "6006ba7218",
    "pay_low": 27.38,
    "pay_high": 47.23,
    "notes": [
@@ -246,6 +379,18 @@
     "VA"
    ],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Medical records",
+    "Disability claims",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|claimsrepresentativeiihealthanddentalus|JR212679": {
@@ -259,6 +404,7 @@
    "fortune": true,
    "req": "JR212679",
    "closes": "2027-01-14",
+   "ad": "59044b9bd6",
    "pay_low": 21.25,
    "pay_high": 22.25,
    "notes": [
@@ -273,6 +419,17 @@
     "NY"
    ],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Coordination of benefits",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|codingauditorsenior|JR207905": {
@@ -286,6 +443,7 @@
    "fortune": true,
    "req": "JR207905",
    "closes": "2027-01-11",
+   "ad": "b09d348267",
    "pay_low": null,
    "pay_high": null,
    "notes": [
@@ -306,6 +464,15 @@
     "TX"
    ],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Disability claims",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|auditreimbursementiiiandsenior|JR210841": {
@@ -319,6 +486,7 @@
    "fortune": true,
    "req": "JR210841",
    "closes": "2027-01-06",
+   "ad": "3d7cb73922",
    "pay_low": 30.36,
    "pay_high": 60.33,
    "notes": [
@@ -371,6 +539,17 @@
     "WV"
    ],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "Medicaid",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "centene|siuinvestigator|1680643": {
@@ -384,6 +563,7 @@
    "fortune": true,
    "req": "1680643",
    "closes": "2026-12-30",
+   "ad": "6bb9fce788",
    "pay_low": 27.02,
    "pay_high": 48.56,
    "notes": [
@@ -395,6 +575,15 @@
     "PA"
    ],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Eligibility and benefits",
+    "Medical records",
+    "Adjustments and overpayments"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "humana|certifiedinpatientmedicalcodingauditor|R-438566": {
@@ -408,6 +597,7 @@
    "fortune": true,
    "req": "R-438566",
    "closes": "2026-12-31",
+   "ad": "c88c1c4cfb",
    "pay_low": 34.18,
    "pay_high": 47.02,
    "notes": [
@@ -418,6 +608,24 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Disability claims",
+    "HIPAA",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "humana|inpatientmedicalcodingauditor|R-441042": {
@@ -431,6 +639,7 @@
    "fortune": true,
    "req": "R-441042",
    "closes": "2027-01-01",
+   "ad": "997989acad",
    "pay_low": 34.18,
    "pay_high": 47.02,
    "notes": [
@@ -441,6 +650,24 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Disability claims",
+    "HIPAA",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "humana|fraudandwasteinvestigator|R-435686": {
@@ -454,6 +681,7 @@
    "fortune": true,
    "req": "R-435686",
    "closes": "2026-12-30",
+   "ad": "f429e582f9",
    "pay_low": 31.25,
    "pay_high": 42.6,
    "notes": [
@@ -467,6 +695,19 @@
     "SC"
    ],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "Medical records",
+    "Medical necessity",
+    "Adjustments and overpayments",
+    "Disability claims",
+    "HIPAA",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "molina|senioranalystreimbursementmissouri|2040778": {
@@ -487,6 +728,19 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "Eligibility and benefits",
+    "Provider contracts",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "molina|seniorfraudwasteabuseanalystdataanalyticspowerbidatabricksremote|2040650": {
@@ -507,6 +761,17 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "QNXT",
+    "SQL",
+    "Salesforce",
+    "Power BI"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "molina|auditorclaims|2040447": {
@@ -527,6 +792,16 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Adjustments and overpayments",
+    "Meeting production and quality goals",
+    "Excel",
+    "Data entry",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "molina|seniorauditordelegationoversight|2040724": {
@@ -547,83 +822,11 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "careservice|claimsanalystlhb": {
-   "title": "Claims Analyst - LHB",
-   "company": "Health Care Service Corporation",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/health-care-service-corporation/jobs/claims-analyst-lhb-2867244324?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 14.97,
-   "pay_high": 28.12,
-   "notes": [
-    "Pay range starts below $17/hr",
-    "Not open in California, New York, Alaska, and Hawaii"
+   "needs": [],
+   "skills": [
+    "Excel"
    ],
-   "out": [
-    "AK",
-    "CA",
-    "HI",
-    "NY"
-   ],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "luminare|srclaimsanalystlhb": {
-   "title": "Sr Claims Analyst - LHB",
-   "company": "Luminare Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/luminare-health/jobs/sr-claims-analyst-lhb?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 18.07,
-   "pay_high": 33.92,
-   "notes": [
-    "Not open in California, New York, Alaska, and Hawaii"
-   ],
-   "out": [
-    "AK",
-    "CA",
-    "HI",
-    "NY"
-   ],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "luminare|claimsanalystlhb": {
-   "title": "Claims Analyst - LHB",
-   "company": "Luminare Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/luminare-health/jobs/claims-analyst-lhb?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 14.97,
-   "pay_high": 28.12,
-   "notes": [
-    "Pay range starts below $17/hr",
-    "Not open in California, New York, Alaska, and Hawaii"
-   ],
-   "out": [
-    "AK",
-    "CA",
-    "HI",
-    "NY"
-   ],
-   "only": [],
-   "listed": [],
-   "match": true,
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "allcaretoyou|providerdisputeresolutionpdrspecialist": {
@@ -642,6 +845,16 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Medicare",
+    "Prior authorization",
+    "Provider contracts",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "hanoverinsurance|claimsmedicalstrategysrmedicalclaimsconsultant": {
@@ -660,6 +873,13 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Medical records",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "guidehouse|revenueintegritycodingbillingspecialist": {
@@ -681,6 +901,20 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "CMS-1500 and UB-04",
+    "Medical necessity",
+    "Disability claims"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "rxredefined|woundcaredmebillingspecialist": {
@@ -701,6 +935,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "CMS-1500 and UB-04",
+    "Medical necessity",
+    "Adjustments and overpayments",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "carle|accountsreceivableinsurancespecialist1musthavehospitalbillingepicme": {
@@ -719,6 +965,15 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Prior authorization",
+    "HIPAA",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "brightspringservices|billingspecialistremote": {
@@ -739,6 +994,11 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Provider contracts"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "sevita|arcollectionsspecialist": {
@@ -757,6 +1017,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "CMS-1500 and UB-04",
+    "Adjustments and overpayments",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "prudentialfinancial|disabilityclaimsspecialist": {
@@ -777,6 +1049,15 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Disability claims"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "peak|claimsoperationcrmspecialistpeakhealth": {
@@ -797,6 +1078,20 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Medicare",
+    "Eligibility and benefits",
+    "Adjustments and overpayments",
+    "HIPAA",
+    "Meeting production and quality goals",
+    "Excel",
+    "Data entry",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "allieduniversal|healthcarefraudmedicalrecordauditor": {
@@ -815,6 +1110,21 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Medical necessity",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Meeting production and quality goals",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "enablecomp|codingdenialsauditorrecovery": {
@@ -836,6 +1146,23 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "DRG",
+    "3M or Encoder tools"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "truevet|disabilityclaimsseniorrepresentative": {
@@ -854,6 +1181,17 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Medical records",
+    "Disability claims",
+    "Research"
+   ],
+   "extras": [
+    "Bachelor's degree"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "aurora|epicapplicationanalysthospitalbillingclaims": {
@@ -872,6 +1210,15 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Eligibility and benefits",
+    "Disability claims",
+    "Research"
+   ],
+   "extras": [
+    "Epic"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "brightspringservices|3rdpartyclaimsspecialistiiremote": {
@@ -890,6 +1237,15 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "norton|revenuecycleanalysthospitalbillingcollectionsdaysfullyremote": {
@@ -921,6 +1277,11 @@
    ],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "cotiviti|medicalreviewauditorfraudwasteandabuse": {
@@ -942,6 +1303,21 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a nursing license",
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "claritev|medicalcodingspecialistcontentideationandconfiguration": {
@@ -963,6 +1339,23 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a nursing license",
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "CMS-1500 and UB-04",
+    "Medical records",
+    "Provider contracts",
+    "Excel"
+   ],
+   "extras": [
+    "SQL",
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "cotiviti|paymentaccuracycobspecialist": {
@@ -981,32 +1374,17 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "careservice|codinginvestigatorauditorworkfromhome": {
-   "title": "Coding Investigator Auditor - Work From Home",
-   "company": "Health Care Service Corporation",
-   "place": "Remote: United States",
-   "posted": "2026-12-19",
-   "link": "https://himalayas.app/companies/health-care-service-corporation/jobs/coding-investigator-auditor-work-from-home-1113224879?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 30.43,
-   "pay_high": 54.95,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Not open in California, New York, Alaska, and Hawaii"
+   "needs": [],
+   "skills": [
+    "Coordination of benefits",
+    "Medicare",
+    "Medicaid",
+    "Adjustments and overpayments",
+    "HIPAA",
+    "Excel",
+    "Research"
    ],
-   "out": [
-    "AK",
-    "CA",
-    "HI",
-    "NY"
-   ],
-   "only": [],
-   "listed": [],
-   "match": false,
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "cotiviti|auditorclinicalvalidationoutpatientspecialtyclinical": {
@@ -1028,6 +1406,24 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 7+ years of related experience"
+   ],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Medical necessity",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "HIPAA",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "DRG",
+    "3M or Encoder tools"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "corrohealth|drgrevenueintegrityauditor": {
@@ -1048,6 +1444,19 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "exl|diagnosisrelatedgroupdrgauditoriiihealthcare": {
@@ -1066,6 +1475,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "CPT, ICD-10 and HCPCS codes",
+    "Adjustments and overpayments",
+    "HIPAA",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "DRG",
+    "3M or Encoder tools"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "e4|inpatientauditorparttime": {
@@ -1086,6 +1507,19 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Medical records",
+    "Disability claims",
+    "HIPAA",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "e4|professionalfeeauditoreducator": {
@@ -1104,6 +1538,19 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Medical records",
+    "Disability claims",
+    "HIPAA",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "Epic"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "banner|inpatientfacilitycodingauditor": {
@@ -1125,6 +1572,17 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 7+ years of related experience"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "dukeuniversity|inpatientcodingcompliancespecialistremotencus27710": {
@@ -1161,6 +1619,17 @@
    ],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Medicare",
+    "Medicaid",
+    "HIPAA"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "enablecomp|remotedrgreviewer": {
@@ -1181,6 +1650,21 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "gebbs|profeecodingauditor": {
@@ -1202,6 +1686,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "exl|diagnosisrelatedgroupdrginpatientrehabilitationfacilityirfauditor": {
@@ -1220,6 +1716,9 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "exl|paymentintegrityconceptdevelopmentsme": {
@@ -1238,6 +1737,12 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Provider contracts",
+    "Adjustments and overpayments"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "exl|paymentintegritysubjectmatterexpertinpatientoutpatient": {
@@ -1256,6 +1761,11 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Adjustments and overpayments"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "labcorp|billingcoordinatorihealthcarebillingspecialistremote": {
@@ -1276,6 +1786,12 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Data entry",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "aurora|codingreimbursementspecialistiiirevenuecyclelevinecancer": {
@@ -1296,6 +1812,16 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "paradigm|revenuecyclepaymentspecialist": {
@@ -1314,6 +1840,14 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "qhr|revenuecycletrainerandqaauditor": {
@@ -1332,6 +1866,15 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Medicare",
+    "Medicaid",
+    "Disability claims",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "corrohealth|outpatientprofeeandfacilitycodingspecialist": {
@@ -1352,6 +1895,15 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "brightspringservices|benefitsinvestigationspecialistremote": {
@@ -1370,6 +1922,12 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Eligibility and benefits",
+    "Prior authorization"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "gainwelltechnologies|priorauthorizationspecialistremoteusanycitywius99999": {
@@ -1390,6 +1948,13 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Medicaid",
+    "Prior authorization",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "carevma|medicalbillingspecialist": {
@@ -1408,6 +1973,13 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Prior authorization"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "quantile|parttimepharmacypriorauthorizationspecialist": {
@@ -1426,6 +1998,11 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Prior authorization"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|claimsrepresentativeihealthdentalus|JR212677": {
@@ -1439,6 +2016,7 @@
    "fortune": true,
    "req": "JR212677",
    "closes": "2027-01-14",
+   "ad": "fe47343958",
    "pay_low": 19.5,
    "pay_high": 19.75,
    "notes": [
@@ -1453,6 +2031,15 @@
     "NY"
    ],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:58:11+00:00"
   },
   "humana|claimsresearchresolution|R-438812": {
@@ -1466,6 +2053,7 @@
    "fortune": true,
    "req": "R-438812",
    "closes": "",
+   "ad": "cb8cb93bd3",
    "pay_low": 28.51,
    "pay_high": 38.89,
    "notes": [
@@ -1483,6 +2071,20 @@
     "OH"
    ],
    "match": false,
+   "needs": [
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "Provider contracts",
+    "Disability claims",
+    "HIPAA",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-22T22:58:11+00:00"
   },
   "medlogix|claimsprocessor100remote": {
@@ -1501,6 +2103,16 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [
+    "FMLA"
+   ],
    "found": "2026-12-22T22:58:11+00:00"
   },
   "elevance|codinganalystsr|JR213860": {
@@ -1514,6 +2126,7 @@
    "fortune": true,
    "req": "JR213860",
    "closes": "2027-01-01",
+   "ad": "5d4e11f3fd",
    "pay_low": null,
    "pay_high": null,
    "notes": [
@@ -1533,24 +2146,18 @@
     "TN"
    ],
    "match": false,
-   "found": "2026-12-23T11:02:12+00:00"
-  },
-  "hanoverinsurance|claimsmedicalstrategymgrmedicalstrategy": {
-   "title": "Claims - Medical Strategy - Mgr Medical Strategy",
-   "company": "The Hanover Insurance Group",
-   "place": "Remote: United States",
-   "posted": "2026-12-23",
-   "link": "https://himalayas.app/companies/the-hanover-insurance-group/jobs/claims-medical-strategy-mgr-medical-strategy?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 50.48,
-   "pay_high": 60.1,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Disability claims",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
    "found": "2026-12-23T11:02:12+00:00"
   },
   "crawford|medicalclaimanalyst": {
@@ -1569,6 +2176,12 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Disability claims"
+   ],
+   "extras": [],
    "found": "2026-12-23T11:02:12+00:00"
   },
   "commonspirit|auditorcoderspecialist": {
@@ -1589,6 +2202,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "CPT, ICD-10 and HCPCS codes",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [
+    "Epic"
+   ],
    "found": "2026-12-23T11:02:12+00:00"
   },
   "clover|inpatientcoderassociatepaymentintegrity": {
@@ -1609,6 +2234,21 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Medicare",
+    "Medical records",
+    "Adjustments and overpayments",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-23T11:02:12+00:00"
   },
   "cvs|representativeiclaimsprocessing|R1127374": {
@@ -1622,6 +2262,7 @@
    "fortune": true,
    "req": "R1127374",
    "closes": "2027-01-07",
+   "ad": "c486acee1b",
    "pay_low": 17.0,
    "pay_high": 28.46,
    "notes": [
@@ -1637,6 +2278,15 @@
     "AZ"
    ],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Meeting production and quality goals",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-24T10:34:04+00:00"
   },
   "cvs|codingdataqualityauditoranalyst|R1137868": {
@@ -1650,6 +2300,7 @@
    "fortune": true,
    "req": "R1137868",
    "closes": "2026-12-29",
+   "ad": "1c6dc8ba82",
    "pay_low": 21.1,
    "pay_high": 44.99,
    "notes": [
@@ -1668,6 +2319,22 @@
     "PA"
    ],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Medical records",
+    "Medical necessity",
+    "HIPAA",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-24T10:34:04+00:00"
   },
   "solutionhealth|epicapplicationsanalyst14hospitalbillingadminandhospitalbillingcla": {
@@ -1686,6 +2353,14 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Disability claims",
+    "Research"
+   ],
+   "extras": [
+    "Epic"
+   ],
    "found": "2026-12-24T10:34:04+00:00"
   },
   "commence|outpatientsurgicalauditorfullorparttime": {
@@ -1708,6 +2383,20 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a nursing license",
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Medical necessity",
+    "HIPAA"
+   ],
+   "extras": [],
    "found": "2026-12-24T10:34:04+00:00"
   },
   "cvs|seniorclaimbenefitadjustermeritainhealth|R1083766": {
@@ -1721,6 +2410,7 @@
    "fortune": true,
    "req": "R1083766",
    "closes": "2026-12-28",
+   "ad": "b92a500773",
    "pay_low": 18.5,
    "pay_high": 42.35,
    "notes": [
@@ -1731,6 +2421,18 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Prior authorization",
+    "Medical necessity",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
    "found": "2026-12-25T10:26:31+00:00"
   },
   "modernizingmedicine|medicalcodingauditor": {
@@ -1751,6 +2453,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "CPT, ICD-10 and HCPCS codes",
+    "Excel",
+    "Data entry",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "stcharlessystem|insurancefollowupdenialsspecialist1": {
@@ -1772,6 +2486,21 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Coordination of benefits",
+    "Prior authorization",
+    "Medical records",
+    "Medical necessity",
+    "Provider contracts",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "belle|revenuecycleeligibilitycredentialingspecialistfullyremote": {
@@ -1790,6 +2519,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Appeals and denials",
+    "Coordination of benefits",
+    "Medicare",
+    "Medicaid",
+    "Eligibility and benefits",
+    "Medical records",
+    "HIPAA",
+    "Excel"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "corrohealth|priorauthorizationspecialist": {
@@ -1810,24 +2551,14 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-26T10:14:34+00:00"
-  },
-  "aspirion|claimsspecialistmotorvehicleaccidentfullyremote": {
-   "title": "Claims Specialist, Motor Vehicle Accident (Fully Remote)",
-   "company": "Aspirion",
-   "place": "Remote: United States",
-   "posted": "2026-12-25",
-   "link": "https://himalayas.app/companies/aspirion/jobs/claims-specialist-motor-vehicle-accident-fully-remote?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 17.0,
-   "pay_high": 25.6,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
+   "needs": [],
+   "skills": [
+    "Prior authorization",
+    "Medical necessity",
+    "HIPAA",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "imagine360|clientreimbursementintakespecialist": {
@@ -1846,6 +2577,15 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Medicare",
+    "CMS-1500 and UB-04",
+    "Disability claims",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "voyafinancial|claimsanalystleavedisability": {
@@ -1866,6 +2606,15 @@
    "only": [],
    "listed": [],
    "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Disability claims",
+    "Excel"
+   ],
+   "extras": [
+    "FMLA"
+   ],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "abbott|revenuecyclesystemsspecialistiii": {
@@ -1884,24 +2633,18 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-26T10:14:34+00:00"
-  },
-  "highmark|associateclaimsprocessorfebruarytrainingclass": {
-   "title": "Associate Claims Processor - February Training Class",
-   "company": "Highmark Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-25",
-   "link": "https://himalayas.app/companies/highmark-health/jobs/associate-claims-processor-february-training-class?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 18.0,
-   "pay_high": 24.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Prior authorization",
+    "Provider contracts",
+    "HIPAA"
+   ],
+   "extras": [
+    "Epic"
+   ],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "exl|itemizedbillreviewauditoriiiibr": {
@@ -1915,11 +2658,22 @@
    "fortune": false,
    "pay_low": 33.65,
    "pay_high": 43.27,
-   "notes": [],
+   "notes": [
+    "Ad mentions a nursing license"
+   ],
    "out": [],
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a nursing license"
+   ],
+   "skills": [
+    "Medicare",
+    "Medical records",
+    "Provider contracts"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "examinationresources|pharmacybenefitmanagementexaminer": {
@@ -1938,6 +2692,14 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "wvumedicine|hbcodingauditoreducator": {
@@ -1958,6 +2720,18 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Meeting production and quality goals"
+   ],
+   "extras": [
+    "DRG"
+   ],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "ensemblepartners|seniorcodingcomplianceauditorinpatient": {
@@ -1979,7 +2753,472 @@
    "only": [],
    "listed": [],
    "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 7+ years of related experience"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "Epic",
+    "DRG"
+   ],
    "found": "2026-12-26T10:14:34+00:00"
+  },
+  "astrana|srclaimsauditordelegationoversight": {
+   "title": "Sr. Claims Auditor (Delegation Oversight)",
+   "company": "Astrana Health",
+   "place": "Remote: United States",
+   "posted": "2026-12-26",
+   "link": "https://himalayas.app/companies/astrana-health/jobs/sr-claims-auditor-delegation-oversight?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 34.8,
+   "pay_high": 38.46,
+   "notes": [
+    "Ad mentions 7+ years of related experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions 7+ years of related experience"
+   ],
+   "skills": [
+    "Claims processing",
+    "Coordination of benefits",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "CMS-1500 and UB-04",
+    "Eligibility and benefits",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "americanpartners|medicareriskadjustmentcodingspecialist": {
+   "title": "Medicare Risk Adjustment Coding Specialist",
+   "company": "American Health Partners",
+   "place": "Remote: United States",
+   "posted": "2026-12-26",
+   "link": "https://himalayas.app/companies/american-health-partners/jobs/medicare-risk-adjustment-coding-specialist?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Disability claims",
+    "Meeting production and quality goals"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "exl|clinicalvalidationauditorcvaauditoriii": {
+   "title": "Clinical Validation Auditor (CVA) Auditor III",
+   "company": "EXL",
+   "place": "Remote: United States",
+   "posted": "2026-12-26",
+   "link": "https://himalayas.app/companies/exl/jobs/clinical-validation-auditor-cva-auditor-iii-1545344110?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 28.89,
+   "pay_high": 47.45,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [],
+   "skills": [
+    "Medical records",
+    "Adjustments and overpayments"
+   ],
+   "extras": [
+    "DRG"
+   ],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "cedarssinaimedicalcenter|facilityoutpatientsurgicalandclaimseditauditor": {
+   "title": "Facility Outpatient Surgical and Claims Edit Auditor",
+   "company": "Cedars-Sinai Medical Center",
+   "place": "Remote: United States",
+   "posted": "2026-12-26",
+   "link": "https://himalayas.app/companies/cedars-sinai-medical-center/jobs/facility-outpatient-surgical-and-claims-edit-auditor?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "needs": [],
+   "skills": [
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "unitedhealth|claimsadjuster|2405644": {
+   "title": "Claims Adjuster",
+   "company": "UnitedHealth Group / Optum",
+   "place": "Remote \u00b7 Dallas, Texas",
+   "posted": "2026-12-22",
+   "link": "https://careers.unitedhealthgroup.com/job/dallas/claims-adjuster/34088/104930838288",
+   "source": "UnitedHealth Group / Optum",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "2405644",
+   "ad": "7da3b05a14",
+   "pay_low": 18.0,
+   "pay_high": 32.0,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Prior authorization",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [
+    "Facets"
+   ],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "unitedhealth|medicareclaimsanalystremote|2401044": {
+   "title": "Medicare Claims Analyst - Remote",
+   "company": "UnitedHealth Group / Optum",
+   "place": "Remote \u00b7 Pearland, Texas",
+   "posted": "2026-12-18",
+   "link": "https://careers.unitedhealthgroup.com/job/pearland/medicare-claims-analyst-remote/34088/103787249664",
+   "source": "UnitedHealth Group / Optum",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "2401044",
+   "ad": "b60115f237",
+   "pay_low": 20.0,
+   "pay_high": 36.0,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Prior authorization",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "HIPAA",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "unitedhealth|claimsqualityauditor|2400730": {
+   "title": "Claims Quality Auditor",
+   "company": "UnitedHealth Group / Optum",
+   "place": "Remote \u00b7 Dallas, Texas",
+   "posted": "2026-12-15",
+   "link": "https://careers.unitedhealthgroup.com/job/dallas/claims-quality-auditor/34088/103577242176",
+   "source": "UnitedHealth Group / Optum",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "2400730",
+   "ad": "be038c7c72",
+   "pay_low": 20.0,
+   "pay_high": 36.0,
+   "notes": [
+    "Ad mentions a coding certification",
+    "Ad mentions 18+ years of related experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 18+ years of related experience"
+   ],
+   "skills": [
+    "Claims processing",
+    "Appeals and denials",
+    "Eligibility and benefits",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "unitedhealth|seniorfraudinvestigator|2398944": {
+   "title": "Senior Fraud Investigator",
+   "company": "UnitedHealth Group / Optum",
+   "place": "Remote \u00b7 Eden Prairie, Minnesota",
+   "posted": "2026-12-24",
+   "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-fraud-investigator/34088/105025303504",
+   "source": "UnitedHealth Group / Optum",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "2398944",
+   "ad": "1973813d8a",
+   "pay_low": 28.94,
+   "pay_high": 51.63,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "unitedhealth|seniorfraudinvestigator|2402653": {
+   "title": "Senior Fraud Investigator",
+   "company": "UnitedHealth Group / Optum",
+   "place": "Remote \u00b7 Eden Prairie, Minnesota",
+   "posted": "2026-12-24",
+   "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-fraud-investigator/34088/105025303088",
+   "source": "UnitedHealth Group / Optum",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "2402653",
+   "ad": "80254169f5",
+   "pay_low": 28.94,
+   "pay_high": 51.63,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "highmark|paymentintegrityclinicianremotecertifiedinpatientcodercic|J291539": {
+   "title": "Payment Integrity Clinician - (Remote) Certified Inpatient Coder (CIC)",
+   "company": "Highmark Health",
+   "place": "PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington; NC, Working at Home - N Carolina and 47 more",
+   "posted": "2026-12-17",
+   "link": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Payment-Integrity-Clinician----Remote-_J291539",
+   "source": "Highmark Health",
+   "via": "Company careers site",
+   "fortune": false,
+   "req": "J291539",
+   "closes": "",
+   "ad": "2ee0d60d08",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a nursing license"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a nursing license"
+   ],
+   "skills": [
+    "Claims processing",
+    "HIPAA"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "highmark|clientbenefitanalyst|J290149": {
+   "title": "Client Benefit Analyst",
+   "company": "Highmark Health",
+   "place": "PA, Working at Home - Pennsylvania",
+   "posted": "2026-12-14",
+   "link": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Client-Benefit-Analyst_J290149",
+   "source": "Highmark Health",
+   "via": "Company careers site",
+   "fortune": false,
+   "req": "J290149",
+   "closes": "",
+   "ad": "53679974ef",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [
+    "PA"
+   ],
+   "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "HIPAA"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "hcsc|claimsanalystlhb|R0055979": {
+   "title": "Claims Analyst - LHB",
+   "company": "Health Care Service Corporation",
+   "place": "Work From Home (HB)",
+   "posted": "2026-12-21",
+   "link": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/Work-From-Home-HB/Claims-Analyst---LHB_R0055979-1",
+   "source": "Health Care Service Corporation",
+   "via": "Company careers site",
+   "fortune": false,
+   "req": "R0055979",
+   "closes": "2026-12-27",
+   "ad": "acb9baff70",
+   "pay_low": 14.97,
+   "pay_high": 28.12,
+   "notes": [
+    "Pay range starts below $17/hr",
+    "Not open in California, New York, Alaska, and Hawaii"
+   ],
+   "out": [
+    "AK",
+    "CA",
+    "HI",
+    "NY"
+   ],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Excel"
+   ],
+   "extras": [
+    "Microsoft Access"
+   ],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "hcsc|srclaimsanalystlhb|R0055977": {
+   "title": "Sr Claims Analyst - LHB",
+   "company": "Health Care Service Corporation",
+   "place": "Work From Home (HB)",
+   "posted": "2026-12-21",
+   "link": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/Work-From-Home-HB/Sr-Claims-Analyst---LHB_R0055977-1",
+   "source": "Health Care Service Corporation",
+   "via": "Company careers site",
+   "fortune": false,
+   "req": "R0055977",
+   "closes": "2026-12-27",
+   "ad": "3d71873549",
+   "pay_low": 18.07,
+   "pay_high": 33.92,
+   "notes": [
+    "Not open in California, New York, Alaska, and Hawaii"
+   ],
+   "out": [
+    "AK",
+    "CA",
+    "HI",
+    "NY"
+   ],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Eligibility and benefits",
+    "Disability claims",
+    "Excel"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
+  },
+  "hcsc|codinginvestigatorauditorworkfromhome|R0055146": {
+   "title": "Coding Investigator Auditor - Work From Home",
+   "company": "Health Care Service Corporation",
+   "place": "National Remote; MT - Helena; NM - Albuquerque; OK - Tulsa and 2 more",
+   "posted": "2026-12-16",
+   "link": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Coding-Investigator-Auditor---Work-From-Home_R0055146-1",
+   "source": "Health Care Service Corporation",
+   "via": "Company careers site",
+   "fortune": false,
+   "req": "R0055146",
+   "closes": "",
+   "ad": "0530ab2d54",
+   "pay_low": 30.43,
+   "pay_high": 54.95,
+   "notes": [
+    "Ad mentions a coding certification",
+    "Not open in California, New York, Alaska, and Hawaii"
+   ],
+   "out": [
+    "AK",
+    "CA",
+    "HI",
+    "NY"
+   ],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Excel",
+    "Research"
+   ],
+   "extras": [],
+   "found": "2026-12-27T16:59:04+00:00"
   }
  }
 }
