@@ -50,6 +50,8 @@ article p strong{font-size:1.15rem}
 @media(max-width:560px){.acts{flex:1 1 100%}.grid>div{padding:32px 16px 136px}.grid svg{top:auto;bottom:0;height:124px}}
 @media(min-width:561px) and (max-width:900px){.grid>div{padding-left:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 16px}.picks label{display:flex;gap:8px;align-items:baseline;overflow-wrap:anywhere}.picks input{flex:none}#hide h3{margin:16px 0 8px;font-size:1rem}
+.skills{font-size:.95rem;margin-top:6px}
 </style></head><body>
 <header class="grid">
 <svg viewBox="0 0 1200 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
@@ -69,8 +71,15 @@ article p strong{font-size:1.15rem}
 <div class="row">
 <label><input type="checkbox" id="strong"> Strong matches only</label>
 <label><input type="checkbox" id="fortune"> Fortune 500 only</label>
+<label><input type="checkbox" id="easy"> Hide jobs asking for a certification, nursing license or 5+ years</label>
 <select id="sort" aria-label="Sort jobs"><option value="best">Best match first</option><option value="new">Newest first</option><option value="pay">Highest pay first</option></select>
 </div>
+<details id="hide"><summary>Companies to hide <span id="hidecount"></span></summary>
+<p class="soft">Tick a company to hide its open jobs. Jobs you already marked stay on your lists. Your choices stay in this browser.</p>
+<div class="row"><button id="shownone" type="button">Show every company again</button></div>
+<h3>Fortune 500 companies</h3><div class="picks" id="fortunepicks"></div>
+<h3>Other companies with jobs right now</h3><div class="picks" id="otherpicks"></div>
+</details>
 <details id="setup"><summary>My private list and settings</summary>
 <p class="soft">Everything here stays in this browser. It is never sent to GitHub or shown to other visitors.</p>
 <div class="row"><label for="file">Load my list:</label><input type="file" id="file" accept=".csv,.json"></div>
@@ -81,20 +90,23 @@ article p strong{font-size:1.15rem}
 </details>
 <p id="count" class="soft" role="status"></p>
 <div id="list"></div>
-<p class="soft">Hourly figures for salaried jobs assume 40 hours a week. Strong match means claims, appeals or similar work with no certification, license or 5+ years mentioned. It is a rough guide. Some listings come from <a href="https://himalayas.app">Himalayas</a>. UnitedHealth Group and Optum are not searched: <a href="https://careers.unitedhealthgroup.com/">check their careers site</a>.</p>
+<p class="soft">Hourly figures for salaried jobs assume 40 hours a week. Strong match means claims, appeals or similar work with no certification, license or 5+ years mentioned. It is a rough guide. Some listings come from <a href="https://himalayas.app">Himalayas</a>.</p>
 </main>
 <script>
 "use strict";
 const $=id=>document.getElementById(id), KEY="claims-job-page";
 const STATES="AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(" ");
-let data={jobs:{},problems:[]}, mine={apps:[],companies:[],marks:{},kept:{},state:"",view:"todo"};
+let data={jobs:{},problems:[]}, mine={apps:[],companies:[],marks:{},kept:{},state:"",view:"todo",hidden:[],easy:false};
 try{mine=Object.assign(mine,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(mine))}catch(e){$("loaded").textContent="This browser is not saving your list. Try Chrome or Edge, and not a private window."}};
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
 const TABS=[["todo","Not applied"],["applied","Applied"],["rejected","Rejected"],["nogo","No go"],["all","All open jobs"]];
 
+/* Fortune 500 companies this search collects from. GuideWell, Quest, HCA, Tenet and Oscar are only found through the Himalayas job board. */
+const FORTUNE=["CVS Health / Aetna","The Cigna Group","Elevance Health","Centene","Humana","McKesson","Cencora","Cardinal Health","Labcorp","Abbott","Molina Healthcare","UnitedHealth Group / Optum","GuideWell / Florida Blue","Quest Diagnostics","HCA Healthcare","Tenet Healthcare","Oscar Health"];
+
 /* ---- comparing jobs with your list ---- */
-const ALIASES=[[/united ?health|\buhg\b|optum/,"unitedhealth"],[/\bcvs\b|aetna/,"cvs"],[/\bfl blue|florida blue|guidewell/,"floridablue"],[/\babb?ott?\b/,"abbott"],[/cigna|evernorth/,"cigna"],[/elevance|anthem|carelon/,"elevance"],[/\bhca\b/,"hca"],[/\bsana\b/,"sana"],[/met ?life/,"metlife"]];
+const ALIASES=[[/united ?health|\buhg\b|optum/,"unitedhealth"],[/\bcvs\b|aetna/,"cvs"],[/\bfl blue|florida blue|guidewell/,"floridablue"],[/\babb?ott?\b/,"abbott"],[/cigna|evernorth/,"cigna"],[/elevance|anthem|carelon/,"elevance"],[/\bhca\b/,"hca"],[/\bhcsc\b|health care service corp|luminare/,"hcsc"],[/\bsana\b/,"sana"],[/met ?life/,"metlife"]];
 function companyId(name){let low=name.toLowerCase();for(const [p,c] of ALIASES)if(p.test(low))return c;
  return low.replace(/\b(the|inc|llc|corp\w*|company|group|health|healthcare|solutions)\b/g," ").replace(/[^a-z0-9]/g,"")||low.replace(/[^a-z0-9]/g,"")}
 const DROP=new Set("remote wfh us usa the and of job work from at home".split(" ")), SAME={claims:"claim",appeals:"appeal",grievances:"grievance",sr:"senior",1:"i",2:"ii",3:"iii"};
@@ -117,6 +129,16 @@ function compare(job){
 function stateCheck(job){const s=mine.state;if(!s)return"ok";
  if((job.out||[]).includes(s)||(job.only||[]).length&&!job.only.includes(s))return"no";
  return(job.listed||[]).length&&!job.listed.includes(s)?"maybe":"ok"}
+
+/* ---- hiding companies ---- */
+function toggleHide(id,on){mine.hidden=mine.hidden.filter(x=>x!==id);if(on)mine.hidden.push(id);save();draw()}
+function drawPicks(){const names=new Map(FORTUNE.map(n=>[companyId(n),{name:n,fortune:true,n:0}]));
+ for(const j of Object.values(data.jobs)){const id=companyId(j.company);if(!names.has(id))names.set(id,{name:j.company,fortune:!!j.fortune,n:0});names.get(id).n++}
+ for(const id of mine.hidden)if(!names.has(id))names.set(id,{name:(mine.hiddenNames||{})[id]||id,fortune:false,n:0});
+ const make=want=>[...names].filter(([,c])=>c.fortune===want).sort((a,b)=>a[1].name.localeCompare(b[1].name)).map(([id,c])=>{const l=el("label"),b=el("input");b.type="checkbox";b.checked=mine.hidden.includes(id);b.dataset.id=id;
+  b.onchange=()=>{mine.hiddenNames=Object.assign({},mine.hiddenNames,{[id]:c.name});toggleHide(id,b.checked);const again=document.querySelector(`.picks input[data-id="${id}"]`);if(again)again.focus()};l.append(b,el("span",`${c.name} (${c.n})`));return l});
+ $("fortunepicks").replaceChildren(...make(true));$("otherpicks").replaceChildren(...make(false));$("hidecount").textContent=mine.hidden.length?`(${mine.hidden.length} hidden)`:"";$("shownone").hidden=!mine.hidden.length}
+$("shownone").onclick=()=>{mine.hidden=[];save();draw()};
 
 /* ---- reading your list ---- */
 function parseCSV(text){const rows=[];let row=[],cell="",q=false;text=text.replace(/^\uFEFF/,"");
@@ -144,12 +166,12 @@ function readSheet(text){
 $("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{
   const text=await f.text();
   if(/\.json$/i.test(f.name)){const b=JSON.parse(text);if(!b||!Array.isArray(b.apps)||!Array.isArray(b.companies)||typeof b.marks!=="object")throw new Error("That is not a backup from this page.");
-   mine=Object.assign(mine,{apps:b.apps,companies:b.companies,marks:Object.assign({},mine.marks,b.marks),kept:Object.assign({},mine.kept,b.kept),state:b.state||mine.state})}
+   mine=Object.assign(mine,{apps:b.apps,companies:b.companies,marks:Object.assign({},mine.marks,b.marks),kept:Object.assign({},mine.kept,b.kept),state:b.state||mine.state,hidden:[...new Set([...mine.hidden,...(Array.isArray(b.hidden)?b.hidden:[])])],hiddenNames:Object.assign({},mine.hiddenNames,b.hiddenNames)})}
   else{const got=readSheet(text);mine.apps=got.apps;if(got.companies.length)mine.companies=got.companies}
   save();$("state").value=mine.state;$("loaded").textContent=`Loaded ${mine.apps.length} applications. They are saved in this browser.`;draw()
  }catch(err){$("loaded").textContent="That file could not be loaded. "+err.message}e.target.value=""};
 $("backup").onclick=()=>{const a=el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(mine)],{type:"application/json"}));a.download="my-job-list-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
-$("clear").onclick=()=>{if(confirm("Clear your applications and marks from this browser? This cannot be undone unless you have a backup.")){mine={apps:[],companies:[],marks:{},kept:{},state:"",view:"todo"};save();$("state").value="";$("loaded").textContent="Your list was cleared from this browser.";draw()}};
+$("clear").onclick=()=>{if(confirm("Clear your applications and marks from this browser? This cannot be undone unless you have a backup.")){mine={apps:[],companies:[],marks:{},kept:{},state:"",view:"todo",hidden:[],easy:false};save();$("state").value="";$("easy").checked=false;$("loaded").textContent="Your list was cleared from this browser.";draw()}};
 
 /* ---- drawing the page ---- */
 const money=n=>"$"+n.toFixed(2);
@@ -159,10 +181,14 @@ function keep(key,j){const m=mine.marks[key];if(m==="todo")delete mine.kept[key]
 function jobCard(x){const j=x.job,a=el("article"),d=el("div");d.append(el("h2",j.title));const t=el("p");
  if(x.fresh)t.append(el("span","New","tag new"));if(x.strong)t.append(el("span","Strong match","tag"));if(j.fortune)t.append(el("span","Fortune 500","tag"));if(t.childNodes.length)d.append(t);
  d.append(el("p",j.company));const p=el("p");p.append(el("strong",pay(j)));d.append(p,el("p",`Posted ${day(j.posted)} · ${j.place} · via ${j.via}`,"soft"));
+ if((j.skills||[]).length)d.append(el("p",`Your skills it mentions (${j.skills.length}): ${j.skills.join(", ")}`,"skills"));
+ if((j.extras||[]).length)d.append(el("p","Also mentions: "+j.extras.join(", "),"skills soft"));
  if(x.notes.length){const u=el("ul");x.notes.forEach(n=>u.append(el("li",n)));d.append(u)}
  const acts=el("div",null,"acts"),s=el("select");if(/^https:\/\//.test(j.link)){const o=el("a","Open job");o.href=j.link;o.target="_blank";o.rel="noopener noreferrer";acts.append(o)}
  s.setAttribute("aria-label","Your status for "+j.title);TABS.slice(0,4).forEach(([v,n])=>{const o=el("option",n);o.value=v;s.append(o)});s.value=x.status;
- s.onchange=()=>{mine.marks[x.key]=s.value;keep(x.key,j);save();draw()};acts.append(s);a.append(d,acts);return a}
+ s.onchange=()=>{mine.marks[x.key]=s.value;keep(x.key,j);save();draw()};acts.append(s);
+ if(x.status==="todo"){const h=el("button","Hide this company");h.type="button";h.setAttribute("aria-label","Hide jobs from "+j.company);h.onclick=()=>{const id=companyId(j.company);mine.hiddenNames=Object.assign({},mine.hiddenNames,{[id]:j.company});toggleHide(id,true)};acts.append(h)}
+ a.append(d,acts);return a}
 function appCard(r){const a=el("article"),d=el("div");const ago=r.date?Math.round((Date.now()-new Date(r.date+"T12:00"))/864e5):null;
  d.append(el("h2",r.role),el("p",r.company),el("p",`${r.key?"No longer listed. Marked ":r.said+". Applied "}${day(r.date)}${ago==null?"":ago<=0?" (today)":` (${ago} day${ago===1?"":"s"} ago)`}${r.req?" · Job ID "+r.req:""}`,"soft"));a.append(d);
  if(r.key){const acts=el("div",null,"acts"),s=el("select");s.setAttribute("aria-label","Your status for "+r.role);TABS.slice(1,4).forEach(([v,n])=>{const p=el("option",n);p.value=v;s.append(p)});s.value=r.status;
@@ -175,27 +201,30 @@ function score(used){ // applications from the loaded list, plus jobs marked her
  $("score").replaceChildren(box(sent.length,"applications sent"),box(week,"in the last 7 days"));$("score").hidden=!sent.length}
 function draw(){
  const words=$("q").value.toLowerCase().split(/\s+/).filter(Boolean), hit=t=>words.every(w=>t.toLowerCase().includes(w));
- const all=Object.entries(data.jobs), first=all.every(([,j])=>j.found===data.searched), used=new Set(), known=new Set(), jobs=[];let hiddenByState=0;
+ const all=Object.entries(data.jobs), dayAgo=Date.parse(data.searched||0)-864e5, used=new Set(), known=new Set(), jobs=[];let hiddenByState=0,hiddenByYou=0,hiddenByNeeds=0;
  for(const [key,job] of all){const c=compare(job);c.rows.forEach(r=>{used.add(r);known.add(key)});if(mine.marks[key]&&mine.marks[key]!=="todo"&&!mine.kept[key])keep(key,job);const st=stateCheck(job);
+  if((mine.marks[key]||c.status)==="todo"&&mine.hidden.includes(companyId(job.company))){hiddenByYou++;continue}
+  if(mine.easy&&(mine.marks[key]||c.status)==="todo"&&(job.needs||job.notes.filter(n=>/certification|nursing license|\d+\+ years/.test(n))).length){hiddenByNeeds++;continue}
   if(st==="no"){hiddenByState++;continue}
   const notes=[...(job.closes?["Listing closes "+day(job.closes)]:[]),...(st==="maybe"?["Listed only for other states. Check that yours is allowed"]:[]),...c.notes,...job.notes];
-  jobs.push({key,job,notes,status:mine.marks[key]||c.status,strong:job.match&&st==="ok",fresh:!first&&job.found===data.searched})}
- const match=x=>hit([x.job.title,x.job.company,x.job.place,x.job.posted,...x.notes].join(" "))&&(!$("strong").checked||x.strong)&&(!$("fortune").checked||x.job.fortune);
+  jobs.push({key,job,notes,status:mine.marks[key]||c.status,strong:job.match&&st==="ok",fresh:job.found!==data.began&&Date.parse(job.found)>dayAgo})}
+ const match=x=>hit([x.job.title,x.job.company,x.job.place,x.job.posted,...(x.job.skills||[]),...(x.job.extras||[]),...x.notes].join(" "))&&(!$("strong").checked||x.strong)&&(!$("fortune").checked||x.job.fortune);
  const shown=jobs.filter(match), filters=$("strong").checked||$("fortune").checked, gone=Object.entries(mine.kept).filter(([k])=>!data.jobs[k]).map(([key,k])=>({...k,key,said:"",req:""})), apps=filters?[]:[...gone,...mine.apps.filter(r=>!used.has(r))].filter(r=>hit(r.role+" "+r.company+" "+r.said));
- score(known);
+ drawPicks();score(known);
  const n=v=>v==="all"?shown.length:shown.filter(x=>x.status===v).length+apps.filter(a=>a.status===v).length;
  $("tabs").replaceChildren(...TABS.map(([v,name])=>{const b=el("button",`${name} (${n(v)})`);b.setAttribute("aria-pressed",mine.view===v);b.onclick=()=>{mine.view=v;save();draw()};return b}));
  const by=$("sort").value, newer=(a,b)=>b.job.posted.localeCompare(a.job.posted);
- const list=shown.filter(x=>mine.view==="all"||x.status===mine.view).sort((a,b)=>by==="pay"?(b.job.pay_high||0)-(a.job.pay_high||0)||newer(a,b):by==="new"?newer(a,b):(b.strong-a.strong)||newer(a,b));
+ const list=shown.filter(x=>mine.view==="all"||x.status===mine.view).sort((a,b)=>by==="pay"?(b.job.pay_high||0)-(a.job.pay_high||0)||newer(a,b):by==="new"?newer(a,b):(b.strong-a.strong)||(b.job.skills||[]).length-(a.job.skills||[]).length||newer(a,b));
  const rest=mine.view==="all"?[]:apps.filter(a=>a.status===mine.view).sort((a,b)=>b.date.localeCompare(a.date));
  $("list").replaceChildren(...list.map(jobCard),...rest.map(appCard));
- $("count").textContent=(list.length+rest.length?"":words.length||filters?"Nothing here matches your search. ":"Nothing in this list right now. ")+(hiddenByState?`${hiddenByState} job${hiddenByState>1?"s":""} hidden because the ad rules out ${mine.state}.`:"")}
+ $("count").textContent=(list.length+rest.length?"":words.length||filters?"Nothing here matches your search. ":"Nothing in this list right now. ")+(hiddenByState?`${hiddenByState} job${hiddenByState>1?"s":""} hidden because the ad rules out ${mine.state}. `:"")+(hiddenByYou?`${hiddenByYou} job${hiddenByYou>1?"s":""} hidden from companies you chose to hide. `:"")+(hiddenByNeeds?`${hiddenByNeeds} job${hiddenByNeeds>1?"s":""} hidden because the ad asks for a certification, nursing license or 5+ years.`:"")}
 async function load(){try{const r=await fetch("jobs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;data=await r.json();
   const when=new Date(data.searched), old=Date.now()-when>36*36e5;
   $("when").textContent=`${Object.keys(data.jobs).length} jobs posted in the last ${data.days} days. Last searched ${when.toLocaleString("en-US",{month:"long",day:"numeric",hour:"numeric",minute:"2-digit"})}.`;
-  $("problems").replaceChildren(...(old?[el("p","The daily search has not run in over a day. Open the Actions tab on GitHub to check it.","warn")]:[]),...(data.problems.length?[el("p","Not fully checked this time: "+data.problems.map(p=>`${p.name} (${p.why})`).join(", ")+".","warn")]:[]));
+  $("problems").replaceChildren(...(old?[el("p","The search has not run in over a day. Open the Actions tab on GitHub to check it.","warn")]:[]),...(data.problems.length?[el("p","Not fully checked in the last day: "+data.problems.map(p=>`${p.name} (${p.why})`).join(", ")+".","warn")]:[]));
   draw()}catch(e){if(!data.searched)$("when").textContent="The jobs list could not be loaded. If you just set this up, run the search once from the Actions tab on GitHub."}}
 $("state").append(...["",...STATES].map(s=>{const o=el("option",s||"Any");o.value=s;return o}));$("state").value=mine.state;
+$("easy").checked=mine.easy;$("easy").onchange=e=>{mine.easy=e.target.checked;save();draw()};
 $("state").onchange=e=>{mine.state=e.target.value;save();draw()};
 ["q","strong","fortune","sort"].forEach(i=>$(i).addEventListener("input",draw));
 $("setup").open=!mine.apps.length;draw();load();setInterval(load,6e5);
