@@ -1,10 +1,58 @@
 {
- "searched": "2026-12-26T10:14:34+00:00",
+ "searched": "2026-12-27T10:15:16+00:00",
  "days": 14,
  "problems": [
   {
+   "name": "Elevance Health",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Centene",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Humana",
+   "why": "the search ran out of time"
+  },
+  {
    "name": "McKesson",
-   "why": "the site asked the search to slow down"
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Cencora",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Cardinal Health",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Labcorp",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Abbott",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Devoted Health",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Zenith American Solutions",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Molina Healthcare",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Himalayas",
+   "why": "13 of 13 searches failed (the search ran out of time)"
+  },
+  {
+   "name": "The Cigna Group",
+   "why": "the search ran out of time"
   }
  ],
  "extra": [
@@ -808,62 +856,6 @@
    "match": true,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "boogieconsultingprojects|medicalbillingspecialistacupuncturechiropracticpt": {
-   "title": "Medical Billing Specialist (Acupuncture/Chiropractic/PT)",
-   "company": "Boogie Consulting & Projects",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/boogie-consulting-projects/jobs/medical-billing-specialist-acupuncture-chiropractic-pt?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "trusteddoctors|medicalbillinginsurancespecialist": {
-   "title": "Medical Billing Insurance Specialist",
-   "company": "Trusted Doctors",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/trusted-doctors/jobs/medical-billing-insurance-specialist?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "prudentialfinancial|longtermdisabilityclaimsexaminer": {
-   "title": "Long-Term Disability Claims Examiner",
-   "company": "Prudential Financial",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/prudential-financial/jobs/long-term-disability-claims-examiner?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 25.62,
-   "pay_high": 42.31,
-   "notes": [
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "aurora|epicapplicationanalysthospitalbillingclaims": {
    "title": "Epic Application Analyst - Hospital Billing/Claims",
    "company": "Aurora Healthcare",
@@ -931,24 +923,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "behavioralnetwork|billingsystemsanalyst": {
-   "title": "Billing Systems Analyst",
-   "company": "Behavioral Health Network",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/behavioral-health-network/jobs/billing-systems-analyst?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 28.0,
-   "pay_high": 30.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "cotiviti|medicalreviewauditorfraudwasteandabuse": {
    "title": "Medical Review Auditor (Fraud Waste and Abuse)",
    "company": "Cotiviti",
@@ -1007,26 +981,6 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "conceptplus|performancequalityauditortcrs": {
-   "title": "Performance Quality Auditor (TCRS)",
-   "company": "Concept Plus",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/concept-plus/jobs/performance-quality-auditor-tcrs?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "careservice|codinginvestigatorauditorworkfromhome": {
@@ -1432,24 +1386,6 @@
    "notes": [
     "Pay range starts below $17/hr"
    ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "visanteconsulting|medicationaccessspecialistspecialtypharmacybenefit": {
-   "title": "Medication Access Specialist, Specialty/Pharmacy Benefit",
-   "company": "Visante Consulting LLC",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/visante-consulting-llc/jobs/medication-access-specialist-specialty-pharmacy-benefit?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
    "out": [],
    "only": [],
    "listed": [],
