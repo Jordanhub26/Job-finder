@@ -6,6 +6,7 @@ GitHub runs this on a schedule. Nothing personal belongs in this file: it is pub
 
 import hashlib
 import html
+import http.client
 import json
 import os
 import re
@@ -147,6 +148,8 @@ def make_ssl_context():
 
 
 SSL_CONTEXT = make_ssl_context()
+http.client._MAXHEADERS = 1000      # some large sites send more header lines than Python expects
+http.client._MAXLINE = 1 << 20
 
 
 # Seconds between requests, kept apart for each service. They grow if a site says to slow down.
@@ -203,6 +206,8 @@ def get_json(url, body=None, tries=4, page=False):
                 problem = "the site asked the search to slow down"
             elif error.code < 500:
                 break
+        except http.client.HTTPException as error:   # a reply that was cut short or badly formed
+            problem = "the site sent a broken reply (%s)" % type(error).__name__
         except (urllib.error.URLError, OSError) as error:
             problem = str(getattr(error, "reason", error))
             if "CERTIFICATE_VERIFY_FAILED" in problem:
@@ -800,7 +805,7 @@ def main():
             else:
                 print("   Not fully checked: %s" % error, flush=True)
             note.update(tried=now, why=str(error))
-        except (KeyError, TypeError, AttributeError, ValueError) as error:
+        except Exception as error:   # whatever goes wrong at one site, carry on with the others
             note.update(tried=now, why="its job data has changed")
             print("   Skipped: this site's data has changed (%r)" % error, flush=True)
         if finished:  # drop jobs this source no longer lists
