@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-27T16:59:04+00:00",
+ "searched": "2026-12-28T10:30:27+00:00",
  "began": "2026-12-22T22:12:39+00:00",
  "days": 14,
  "problems": [
@@ -13,67 +13,67 @@
  ],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "UnitedHealth Group / Optum": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "EXL": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "CVS Health / Aetna": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "The Cigna Group": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "Elevance Health": {
    "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
-   "why": ""
+   "tried": "2026-12-28T10:30:27+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Centene": {
    "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
-   "why": ""
+   "tried": "2026-12-28T10:30:27+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Humana": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "McKesson": {
-   "tried": "2026-12-27T16:59:04+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": "has many jobs, so the next search picks up where this one stopped"
   },
   "Cencora": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "Cardinal Health": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "Labcorp": {
-   "ok": "2026-12-27T16:59:04+00:00",
-   "tried": "2026-12-27T16:59:04+00:00",
+   "ok": "2026-12-28T10:30:27+00:00",
+   "tried": "2026-12-28T10:30:27+00:00",
    "why": ""
   },
   "Abbott": {
@@ -130,7 +130,9 @@
   "6e12658dbf": "2026-12-27",
   "1b94d79f5d": "2026-12-27",
   "0ccf88e91d": "2026-12-27",
-  "abd2050bca": "2026-12-27"
+  "abd2050bca": "2026-12-27",
+  "30f694e6e2": "2026-12-28",
+  "99f6752a50": "2026-12-28"
  },
  "jobs": {
   "cvs|claimbenefitspecialist|R1106458": {
@@ -1632,41 +1634,6 @@
    ],
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "enablecomp|remotedrgreviewer": {
-   "title": "REMOTE DRG Reviewer",
-   "company": "EnableComp",
-   "place": "Remote: United States",
-   "posted": "2026-12-13",
-   "link": "https://himalayas.app/companies/enablecomp/jobs/remote-drg-reviewer?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Claims processing",
-    "Appeals and denials",
-    "Medicaid",
-    "CPT, ICD-10 and HCPCS codes",
-    "Medical records",
-    "Provider contracts",
-    "Excel"
-   ],
-   "extras": [
-    "DRG"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "gebbs|profeecodingauditor": {
    "title": "ProFee Coding Auditor",
    "company": "GeBBS",
@@ -1901,57 +1868,6 @@
    "skills": [
     "CPT, ICD-10 and HCPCS codes",
     "Meeting production and quality goals",
-    "Excel"
-   ],
-   "extras": [],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "brightspringservices|benefitsinvestigationspecialistremote": {
-   "title": "Benefits Investigation Specialist / Remote",
-   "company": "BrightSpring Health Services",
-   "place": "Remote: United States",
-   "posted": "2026-12-13",
-   "link": "https://himalayas.app/companies/brightspring-health-services/jobs/benefits-investigation-specialist-remote?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 21.0,
-   "pay_high": 26.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [],
-   "skills": [
-    "Eligibility and benefits",
-    "Prior authorization"
-   ],
-   "extras": [],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "gainwelltechnologies|priorauthorizationspecialistremoteusanycitywius99999": {
-   "title": "Prior Authorization Specialist - Remote US (Any city, WI, US, 99999)",
-   "company": "Gainwell Technologies",
-   "place": "Remote: United States",
-   "posted": "2026-12-13",
-   "link": "https://himalayas.app/companies/gainwell-technologies/jobs/prior-authorization-specialist-remote-us-any-city-wi-us-99999?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 14.66,
-   "pay_high": 20.91,
-   "notes": [
-    "Pay range starts below $17/hr"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [],
-   "skills": [
-    "Medicaid",
-    "Prior authorization",
     "Excel"
    ],
    "extras": [],
@@ -2889,37 +2805,6 @@
    "extras": [],
    "found": "2026-12-27T16:59:04+00:00"
   },
-  "unitedhealth|claimsadjuster|2405644": {
-   "title": "Claims Adjuster",
-   "company": "UnitedHealth Group / Optum",
-   "place": "Remote \u00b7 Dallas, Texas",
-   "posted": "2026-12-22",
-   "link": "https://careers.unitedhealthgroup.com/job/dallas/claims-adjuster/34088/104930838288",
-   "source": "UnitedHealth Group / Optum",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "2405644",
-   "ad": "7da3b05a14",
-   "pay_low": 18.0,
-   "pay_high": 32.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "needs": [],
-   "skills": [
-    "Claims processing",
-    "Eligibility and benefits",
-    "Prior authorization",
-    "Meeting production and quality goals",
-    "Research"
-   ],
-   "extras": [
-    "Facets"
-   ],
-   "found": "2026-12-27T16:59:04+00:00"
-  },
   "unitedhealth|medicareclaimsanalystremote|2401044": {
    "title": "Medicare Claims Analyst - Remote",
    "company": "UnitedHealth Group / Optum",
@@ -3219,6 +3104,38 @@
    ],
    "extras": [],
    "found": "2026-12-27T16:59:04+00:00"
+  },
+  "fraudshield|siuclinicalinvestigator": {
+   "title": "SIU Clinical Investigator",
+   "company": "Healthcare Fraud Shield",
+   "place": "Remote: United States",
+   "posted": "2026-12-27",
+   "link": "https://himalayas.app/companies/healthcare-fraud-shield/jobs/siu-clinical-investigator-4752709032?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Meeting production and quality goals",
+    "Research"
+   ],
+   "extras": [
+    "DRG"
+   ],
+   "found": "2026-12-28T10:30:27+00:00"
   }
  }
 }
