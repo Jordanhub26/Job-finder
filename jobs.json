@@ -1,110 +1,105 @@
 {
- "searched": "2027-01-01T10:29:48+00:00",
+ "searched": "2027-01-02T10:14:35+00:00",
  "began": "2026-12-22T22:12:39+00:00",
  "days": 14,
- "problems": [
-  {
-   "name": "Abbott",
-   "why": "has many jobs, so the next search picks up where this one stopped"
-  }
- ],
+ "problems": [],
  "extra": [
   "prior authorization specialist"
  ],
  "sources": {
   "Himalayas": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "UnitedHealth Group / Optum": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "EXL": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": ""
-  },
-  "McKesson": {
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": "",
-   "ok": "2027-01-01T10:29:48+00:00"
-  },
-  "Cencora": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": ""
-  },
-  "Cardinal Health": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": ""
-  },
-  "Labcorp": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": ""
-  },
-  "Abbott": {
-   "ok": "2026-12-30T10:27:47+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": "has many jobs, so the next search picks up where this one stopped"
-  },
-  "Devoted Health": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": ""
-  },
-  "Zenith American Solutions": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
-   "why": ""
-  },
-  "Highmark Health": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "CVS Health / Aetna": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "The Cigna Group": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "Elevance Health": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "Centene": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "Humana": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "McKesson": {
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": "has many jobs, so the next search picks up where this one stopped",
+   "ok": "2027-01-01T10:29:48+00:00"
+  },
+  "Cencora": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "Cardinal Health": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "Labcorp": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "Abbott": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "Devoted Health": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "Zenith American Solutions": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
+   "why": ""
+  },
+  "Highmark Health": {
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "Health Care Service Corporation": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   },
   "Voya Financial": {
-   "ok": "2027-01-01T10:29:48+00:00",
-   "tried": "2027-01-01T10:29:48+00:00",
+   "ok": "2027-01-02T10:14:35+00:00",
+   "tried": "2027-01-02T10:14:35+00:00",
    "why": ""
   }
  },
@@ -148,7 +143,8 @@
   "90e8cdafa5": "2026-12-31",
   "2169af5293": "2026-12-31",
   "48046f7537": "2026-12-31",
-  "c91b803f19": "2027-01-01"
+  "c91b803f19": "2027-01-01",
+  "370d210d55": "2027-01-02"
  },
  "jobs": {
   "elevance|patientsafetydrgclinicalvalidationauditor|JR215767": {
@@ -324,90 +320,6 @@
    "extras": [],
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "humana|certifiedinpatientmedicalcodingauditor|R-438566": {
-   "title": "Certified Inpatient Medical Coding Auditor",
-   "company": "Humana",
-   "place": "Remote Nationwide",
-   "posted": "2026-12-18",
-   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Certified-Inpatient-Medical-Coding-Auditor_R-438566-1",
-   "source": "Humana",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R-438566",
-   "closes": "2026-12-31",
-   "ad": "c88c1c4cfb",
-   "pay_low": 34.18,
-   "pay_high": 47.02,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Claims processing",
-    "Medicare",
-    "Medicaid",
-    "CPT, ICD-10 and HCPCS codes",
-    "Medical records",
-    "Provider contracts",
-    "Adjustments and overpayments",
-    "Disability claims",
-    "HIPAA",
-    "Excel"
-   ],
-   "extras": [
-    "DRG"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "humana|inpatientmedicalcodingauditor|R-441042": {
-   "title": "Inpatient Medical Coding Auditor",
-   "company": "Humana",
-   "place": "Remote Nationwide",
-   "posted": "2026-12-22",
-   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Inpatient-Medical-Coding-Auditor_R-441042",
-   "source": "Humana",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R-441042",
-   "closes": "2027-01-01",
-   "ad": "997989acad",
-   "pay_low": 34.18,
-   "pay_high": 47.02,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Claims processing",
-    "Medicare",
-    "Medicaid",
-    "CPT, ICD-10 and HCPCS codes",
-    "Medical records",
-    "Provider contracts",
-    "Adjustments and overpayments",
-    "Disability claims",
-    "HIPAA",
-    "Excel"
-   ],
-   "extras": [
-    "DRG"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "molina|seniorauditordelegationoversight|2040724": {
    "title": "Senior Auditor, Delegation Oversight",
    "company": "Molina Healthcare",
@@ -551,189 +463,6 @@
     "Research"
    ],
    "extras": [],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "carle|accountsreceivableinsurancespecialist1musthavehospitalbillingepicme": {
-   "title": "Accounts Receivable Insurance Specialist 1- Must have Hospital Billing, Epic, Me",
-   "company": "Carle Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/carlehealth/jobs/accounts-receivable-insurance-specialist-1-must-have-hospital-billing-epic-me?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 17.26,
-   "pay_high": 27.96,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [],
-   "skills": [
-    "Appeals and denials",
-    "Eligibility and benefits",
-    "Prior authorization",
-    "HIPAA",
-    "Research"
-   ],
-   "extras": [],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "brightspringservices|billingspecialistremote": {
-   "title": "Billing Specialist / Remote",
-   "company": "BrightSpring Health Services",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/brightspring-health-services/jobs/billing-specialist-remote-529447104?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 20.0,
-   "pay_high": 22.0,
-   "notes": [
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [],
-   "skills": [
-    "Provider contracts"
-   ],
-   "extras": [],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "sevita|arcollectionsspecialist": {
-   "title": "AR Collections Specialist",
-   "company": "Sevita",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/sevita/jobs/ar-collections-specialist?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [],
-   "skills": [
-    "Appeals and denials",
-    "Medicare",
-    "Medicaid",
-    "CPT, ICD-10 and HCPCS codes",
-    "CMS-1500 and UB-04",
-    "Adjustments and overpayments",
-    "Excel",
-    "Research"
-   ],
-   "extras": [],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "aurora|epicapplicationanalysthospitalbillingclaims": {
-   "title": "Epic Application Analyst - Hospital Billing/Claims",
-   "company": "Aurora Healthcare",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/aurora-healthcare/jobs/epic-application-analyst-hospital-billing-claims?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 38.2,
-   "pay_high": 57.3,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [],
-   "skills": [
-    "Eligibility and benefits",
-    "Disability claims",
-    "Research"
-   ],
-   "extras": [
-    "Epic"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "cotiviti|medicalreviewauditorfraudwasteandabuse": {
-   "title": "Medical Review Auditor (Fraud Waste and Abuse)",
-   "company": "Cotiviti",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/cotiviti/jobs/medical-review-auditor-fraud-waste-and-abuse?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 33.65,
-   "pay_high": 43.75,
-   "notes": [
-    "Ad mentions a nursing license",
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a nursing license",
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Medicare",
-    "CPT, ICD-10 and HCPCS codes",
-    "Medical records",
-    "Provider contracts",
-    "Excel",
-    "Research"
-   ],
-   "extras": [
-    "DRG"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "claritev|medicalcodingspecialistcontentideationandconfiguration": {
-   "title": "Medical Coding Specialist, Content Ideation and Configuration",
-   "company": "Claritev",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/claritev-com/jobs/medical-coding-specialist-content-ideation-and-configuration?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 29.43,
-   "pay_high": 39.85,
-   "notes": [
-    "Ad mentions a nursing license",
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a nursing license",
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Medicare",
-    "Medicaid",
-    "CPT, ICD-10 and HCPCS codes",
-    "CMS-1500 and UB-04",
-    "Medical records",
-    "Provider contracts",
-    "Excel"
-   ],
-   "extras": [
-    "SQL",
-    "DRG"
-   ],
    "found": "2026-12-22T22:12:39+00:00"
   },
   "cotiviti|paymentaccuracycobspecialist": {
@@ -889,85 +618,6 @@
    ],
    "extras": [
     "Epic"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "banner|inpatientfacilitycodingauditor": {
-   "title": "Inpatient Facility Coding Auditor",
-   "company": "Banner Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/banner-health/jobs/inpatient-facility-coding-auditor?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 32.74,
-   "pay_high": 54.56,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions 7+ years of related experience"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a coding certification",
-    "Ad mentions 7+ years of related experience"
-   ],
-   "skills": [
-    "CPT, ICD-10 and HCPCS codes",
-    "Meeting production and quality goals"
-   ],
-   "extras": [
-    "DRG"
-   ],
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "dukeuniversity|inpatientcodingcompliancespecialistremotencus27710": {
-   "title": "Inpatient Coding Compliance Specialist (Remote, NC, US, 27710)",
-   "company": "Duke University",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/duke-university/jobs/inpatient-coding-compliance-specialist-remote-nc-us-27710?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Location rule: must reside in one of the following states: North Carolina, Alabama, Arizona, Connecticut, District of Columbia, Florida, Georgia, Illinois, Iowa, Kent"
-   ],
-   "out": [],
-   "only": [
-    "AL",
-    "AZ",
-    "CT",
-    "FL",
-    "GA",
-    "IA",
-    "IL",
-    "KY",
-    "LA",
-    "ME",
-    "MI",
-    "MO",
-    "MT",
-    "NC"
-   ],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Medicare",
-    "Medicaid",
-    "HIPAA"
-   ],
-   "extras": [
-    "DRG"
    ],
    "found": "2026-12-22T22:12:39+00:00"
   },
@@ -1538,38 +1188,6 @@
     "Research"
    ],
    "extras": [],
-   "found": "2026-12-26T10:14:34+00:00"
-  },
-  "wvumedicine|hbcodingauditoreducator": {
-   "title": "HB Coding Auditor-Educator",
-   "company": "WVU Medicine",
-   "place": "Remote: United States",
-   "posted": "2026-12-25",
-   "link": "https://himalayas.app/companies/wvu-medicine/jobs/hb-coding-auditor-educator?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "needs": [
-    "Ad mentions a coding certification"
-   ],
-   "skills": [
-    "Appeals and denials",
-    "CPT, ICD-10 and HCPCS codes",
-    "Medical records",
-    "Meeting production and quality goals"
-   ],
-   "extras": [
-    "DRG"
-   ],
    "found": "2026-12-26T10:14:34+00:00"
   },
   "ensemblepartners|seniorcodingcomplianceauditorinpatient": {
@@ -2711,39 +2329,6 @@
    "extras": [],
    "found": "2026-12-31T10:30:03+00:00"
   },
-  "cvs|medicalclaimanalyst|R1128341": {
-   "title": "Medical Claim Analyst",
-   "company": "CVS Health / Aetna",
-   "place": "PA - Work from home",
-   "posted": "2026-12-30",
-   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Work-from-home/Medical-Claim-Analyst_R1128341",
-   "source": "CVS Health / Aetna",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R1128341",
-   "closes": "2027-01-01",
-   "ad": "ee1b12b3fa",
-   "pay_low": 18.5,
-   "pay_high": 35.29,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [
-    "PA"
-   ],
-   "match": true,
-   "needs": [],
-   "skills": [
-    "Claims processing",
-    "Eligibility and benefits",
-    "HIPAA",
-    "Excel"
-   ],
-   "extras": [
-    "Microsoft Access"
-   ],
-   "found": "2026-12-31T10:30:03+00:00"
-  },
   "truevet|disabilityssaclaimsseniorrepresentative": {
    "title": "Disability (SSA) Claims Senior Representative",
    "company": "True Vet Solutions",
@@ -3171,6 +2756,212 @@
    ],
    "extras": [],
    "found": "2027-01-01T10:29:48+00:00"
+  },
+  "horizonbluecrossblueshieldofnewjersey|medicareauditori": {
+   "title": "Medicare Auditor I",
+   "company": "Horizon Blue Cross Blue Shield of New Jersey",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/horizon-blue-cross-blue-shield-of-new-jersey/jobs/medicare-auditor-i-342849679?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 24.42,
+   "pay_high": 32.71,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Adjustments and overpayments",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "Microsoft Access"
+   ],
+   "found": "2027-01-02T10:14:35+00:00"
+  },
+  "cotiviti|auditorclinicalvalidationdrg": {
+   "title": "Auditor Clinical Validation DRG",
+   "company": "Cotiviti",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/cotiviti/jobs/auditor-clinical-validation-drg?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 45.67,
+   "pay_high": 45.67,
+   "notes": [
+    "Ad mentions a coding certification",
+    "Ad mentions 7+ years of related experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification",
+    "Ad mentions 7+ years of related experience"
+   ],
+   "skills": [
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical necessity",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Meeting production and quality goals",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
+   "found": "2027-01-02T10:14:35+00:00"
+  },
+  "brownuniversity|codingqualityreviewerandeducator3": {
+   "title": "Coding Quality Reviewer and Educator-3",
+   "company": "Brown University Health",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/brown-university-health/jobs/coding-quality-reviewer-and-educator-3?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 32.56,
+   "pay_high": 53.71,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "Medicare",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "HIPAA",
+    "Meeting production and quality goals",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "Epic"
+   ],
+   "found": "2027-01-02T10:14:35+00:00"
+  },
+  "inceptionfertility|medicalbillingspecialistwomenshealth": {
+   "title": "Medical Billing Specialist - Women's Health",
+   "company": "Inception Fertility",
+   "place": "Remote: United States",
+   "posted": "2027-01-01",
+   "link": "https://himalayas.app/companies/inception-fertility/jobs/medical-billing-specialist-women-s-health?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [],
+   "skills": [
+    "CPT, ICD-10 and HCPCS codes",
+    "Prior authorization",
+    "Disability claims",
+    "Data entry"
+   ],
+   "extras": [],
+   "found": "2027-01-02T10:14:35+00:00"
+  },
+  "unitedhealth|codingqualityanalyst|2402196": {
+   "title": "Coding Quality Analyst",
+   "company": "UnitedHealth Group / Optum",
+   "place": "Remote \u00b7 Portland, Maine",
+   "posted": "2026-12-30",
+   "link": "https://careers.unitedhealthgroup.com/job/portland/coding-quality-analyst/34088/105261748016",
+   "source": "UnitedHealth Group / Optum",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "2402196",
+   "ad": "e7c81effa8",
+   "pay_low": 29.0,
+   "pay_high": 52.0,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Appeals and denials",
+    "CPT, ICD-10 and HCPCS codes",
+    "Eligibility and benefits",
+    "Medical records",
+    "Excel",
+    "Research"
+   ],
+   "extras": [
+    "3M or Encoder tools"
+   ],
+   "found": "2027-01-02T10:14:35+00:00"
+  },
+  "humana|certifiedinpatientmedicalcodingauditor|R-438566": {
+   "title": "Certified Inpatient Medical Coding Auditor",
+   "company": "Humana",
+   "place": "Remote Nationwide",
+   "posted": "2026-12-31",
+   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Certified-Inpatient-Medical-Coding-Auditor_R-438566-1",
+   "source": "Humana",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R-438566",
+   "closes": "2027-01-14",
+   "ad": "c88c1c4cfb",
+   "pay_low": 34.18,
+   "pay_high": 47.02,
+   "notes": [
+    "Ad mentions a coding certification",
+    "Ad mentions some phone or customer contact"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "needs": [
+    "Ad mentions a coding certification"
+   ],
+   "skills": [
+    "Claims processing",
+    "Medicare",
+    "Medicaid",
+    "CPT, ICD-10 and HCPCS codes",
+    "Medical records",
+    "Provider contracts",
+    "Adjustments and overpayments",
+    "Disability claims",
+    "HIPAA",
+    "Excel"
+   ],
+   "extras": [
+    "DRG"
+   ],
+   "found": "2026-12-22T22:12:39+00:00"
   }
  }
 }
